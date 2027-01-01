@@ -68,15 +68,15 @@ Satu kategori punya banyak produk (kategori 1 : N produk). Kolom `produk.kategor
 
 | No | Skenario | Langkah | Hasil yang diharapkan | Hasil |
 |----|----------|---------|-----------------------|-------|
-| 1 | Login, password salah | Isi password salah, klik Masuk | Muncul "Email atau password salah." | Belum diuji |
-| 2 | Login benar | Login dengan akun admin | Masuk ke daftar kategori | Belum diuji |
-| 3 | Akses tanpa login | Logout, buka /produk | Diarahkan ke halaman login | Belum diuji |
-| 4 | Nama kategori kembar | Tambah kategori "Kaos" | Ditolak, sudah terdaftar | Belum diuji |
-| 5 | Hapus kategori berisi produk | Hapus kategori "Kaos" | Ditolak, kategori masih dipakai | Belum diuji |
-| 6 | Buka URL hapus langsung | Buka /kategori/delete/1 | Halaman 404 | Belum diuji |
-| 7 | Kode produk kembar | Tambah produk berkode KS001 | Ditolak, sudah terdaftar | Belum diuji |
-| 8 | Kode produk bersimbol | Isi kode AB-1 | Hanya boleh huruf dan angka | Belum diuji |
-| 9 | Upload file PDF | Pilih file PDF sebagai gambar | Gambar ditolak | Belum diuji |
-| 10 | Ubah tanpa ganti gambar | Ubah stok, klik Simpan | Gambar lama tetap | Belum diuji |
-| 11 | Ganti gambar | Pilih gambar baru, Simpan | File lama terhapus dari folder | Belum diuji |
-| 12 | Hapus produk | Hapus produk bergambar | Data dan file gambar terhapus | Belum diuji |
+| 1 | Login, password salah | Isi password salah, klik Masuk | Muncul "Email atau password salah." | Sesuai |
+| 2 | Login benar | Login dengan akun admin | Masuk ke daftar kategori | Sesuai |
+| 3 | Akses tanpa login | Logout, buka /produk | Diarahkan ke halaman login | Sesuai |
+| 4 | Nama kategori kembar | Tambah kategori "Kaos" | Ditolak, sudah terdaftar | Sesuai |
+| 5 | Hapus kategori berisi produk | Hapus kategori "Kaos" | Ditolak, kategori masih dipakai | Sesuai |
+| 6 | Buka URL hapus langsung | Buka /kategori/delete/1 | Halaman 404 | Sesuai |
+| 7 | Kode produk kembar | Tambah produk berkode KS001 | Ditolak, sudah terdaftar | Sesuai |
+| 8 | Kode produk bersimbol | Isi kode AB-1 | Hanya boleh huruf dan angka | Sesuai |
+| 9 | Upload file PDF | Pilih file PDF sebagai gambar | Gambar ditolak | Sesuai |
+| 10 | Ubah tanpa ganti gambar | Ubah stok, klik Simpan | Gambar lama tetap | Sesuai |
+| 11 | Ganti gambar | Pilih gambar baru, Simpan | File lama terhapus dari folder | Sesuai |
+| 12 | Hapus produk | Hapus produk bergambar | Data dan file gambar terhapus | Sesuai |
