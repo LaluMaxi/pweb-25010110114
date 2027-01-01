@@ -9,7 +9,7 @@ class Kategori extends CI_Controller
 
         // Belum login: kembali ke halaman login
         if (!$this->session->userdata('user_id')) {
-            redirect('auth');
+            redirect('auth/login');
         }
 
         $this->load->model('KategoriModel');
